@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Ari 💙</title>
+  <style>
+    body {
+      background-color: #f0f0f0;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+      background: url('https://cdn2.thecatapi.com/images/MTY3c25yQ.jpg') repeat center center;
+      background-size: 120px 120px; /* Adjust cat image size */
+    }
+
+    .envelope-container {
+      position: relative;
+      width: 350px;
+      height: 250px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    /* Cute pastel-colored envelope */
+    .envelope {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      background-color: #ffb6c1; /* Soft pink color */
+      border: 2px solid #ff77b3;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      overflow: hidden;
+      border-radius: 12px; /* Rounded edges for a cuter look */
+      background: linear-gradient(145deg, #ffd1e1, #ffb6c1); /* Gradient for the envelope */
+    }
+
+    /* Title on the envelope */
+    .envelope .title {
+      position: absolute;
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 18px;
+      font-weight: bold;
+      color: #ff77b3;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+      z-index: 2;
+    }
+
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 60%;
+      background-color: #ff8ab2; /* Lighter pink for the flap */
+      transform-origin: top center;
+      transition: transform 0.8s ease;
+      border-bottom: 2px solid #ff77b3;
+      z-index: 2;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+
+    .envelope.open .flap {
+      transform: rotateX(-180deg);
+    }
+
+    /* Letter styling */
+    .letter {
+      position: absolute;
+      top: 20%;
+      left: 5%;
+      width: 90%;
+      height: 75%;
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow-y: auto;
+      font-size: 14px;
+      line-height: 1.6;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease;
+      z-index: 1;
+      white-space: pre-wrap;
+      font-family: 'Arial', sans-serif;
+      color: #333;
+    }
+
+    .envelope.open .letter {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Optional: scrollbar styling */
+    .letter::-webkit-scrollbar {
+      width: 6px;
+    }
+    .letter::-webkit-scrollbar-thumb {
+      background: #ccc;
+      border-radius: 4px;
+    }
+
+    /* Optional: Add little paw prints or heart-shaped icons to make it extra cute */
+    .paw-print {
+      font-size: 20px;
+      color: #ff77b3;
+      position: absolute;
+      bottom: 10%;
+      right: 5%;
+      transform: rotate(20deg);
+    }
+
+    /* Heart icon inside the envelope */
+    .heart {
+      font-size: 22px;
+      color: #ff77b3;
+      position: absolute;
+      bottom: 20%;
+      left: 5%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="envelope-container" onclick="toggleEnvelope()">
+  <div class="envelope" id="envelope">
+    <div class="title">For Ari 💙</div> <!-- Title added to the front of the envelope -->
+    <div class="flap"></div>
+    <div class="letter">
+      I love you more than I can really explain, I'm glad I didn't go through with my trolling and I am SO thankful for Val inviting me into /missed otherwise I would've never known such a sweet girl. Yes, I know it's so corneeyyy but I lav yuu. 💙<br><br>
+      
+      You mean the absolute world to me, I've cried to my friends about you, so many times I've cried about you. My friends and everyone who knows, knows how much I do care for you and I wouldn't be able to handle losing you.<br><br>
+      
+      I don't like love, I never did and never will, but you changed my whole perspective on that. I always thought no one was going to change my perspective on love whatsoever; I still think it's such a waste of time, but whenever I get to talk to you I can see why so many people look for love and wander all about love.<br><br>
+      
+      I really do like you Ari, I promise you. I'm so so grateful for you and I really don't know why you still said yes back then, but I'm very happy that you did. I know we've been together for only like, 2 months but I really do like you and I don't think I'd be able to let go of you so easily.<br><br>
+      
+      I know I am a pos, and I really am like I'm very mean and I don't like it, but to you I'm so different to and you really don't know how different I am. I only had my mom & my brother as a will to live, I have still no reason to live but you make everything better, you give me the will to live, I wanna live for you. That seems like I'm burdening you with pressure but I promise you no, I just really like you heh. I lav yu. 🫶
+    </div>
+    <div class="paw-print">🐾</div>
+    <div class="heart">❤️</div>
+  </div>
+</div>
+
+<script>
+  function toggleEnvelope() {
+    document.getElementById("envelope").classList.toggle("open");
+  }
+</script>
+
+</body>
+</html>
